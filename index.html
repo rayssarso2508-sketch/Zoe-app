@@ -1,20 +1,82 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  
-<link rel="manifest" href="./manifest.json">
-<meta name="theme-color" content="#D0DDCB">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<title>ZOE | Zele. Ostente. Escolha.</title>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#D0DDCB">
   <meta name="description" content="ZOE - Zele. Ostente. Escolha.">
-  <link rel="manifest" href="manifest.json">
-  <title>ZOE</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+  <title>ZOE | Zele. Ostente. Escolha.</title>
+  <script src="./script.js" defer></script>
 </head>
+
 <body>
+  <main class="app">
+
+    <section id="inicio" class="tela ativa">
+      <div class="logo">
+        <h1>ZOE</h1>
+        <p>ZELE. OSTENTE. ESCOLHA.</p>
+      </div>
+      <div class="apresentacao">
+        <p class="pequeno">SEU ESPAÇO FEMININO</p>
+        <h2>Conhecimento também é autocuidado.</h2>
+        <p class="descricao">Um espaço de informação, cuidado e valorização feminina.</p>
+        <button id="continuar">CONTINUAR →</button>
+      </div>
+      <footer class="rodape">ZOE • 2026</footer>
+    </section>
+
+    <section id="menu" class="tela">
+      <header class="topo">
+        <h1>ZOE</h1>
+        <p>ZELE. OSTENTE. ESCOLHA.</p>
+      </header>
+      <div class="conteudo">
+        <h2>Explore.</h2>
+        <p class="descricao">Escolha uma categoria para começar.</p>
+        <div id="botoes-categorias" class="botoes-categorias"></div>
+      </div>
+    </section>
+
+    <section id="categoria-tela" class="tela">
+      <button id="voltar-menu" class="botao-voltar">← Voltar</button>
+      <div class="conteudo">
+        <p id="categoria-etiqueta" class="pequeno"></p>
+        <h2 id="titulo-categoria"></h2>
+        <p id="descricao-categoria" class="descricao"></p>
+        <div id="botoes-assuntos" class="botoes-categorias"></div>
+      </div>
+    </section>
+
+    <section id="leitura-tela" class="tela">
+      <button id="voltar-categoria" class="botao-voltar">← Voltar</button>
+      <div class="conteudo">
+        <p id="etiqueta-leitura" class="pequeno"></p>
+        <h2 id="titulo-leitura"></h2>
+        <img id="imagem-leitura" class="imagem-conteudo" alt="">
+        <div id="texto-leitura" class="texto-leitura"></div>
+        <div id="area-link" class="area-link" hidden>
+          <a id="link-externo" href="#" target="_blank" rel="noopener noreferrer">Acessar conteúdo externo →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="aviso-tela" class="tela">
+      <div class="topo">
+        <h1>ZOE</h1>
+        <p>AVISO DE CONTEÚDO SENSÍVEL</p>
+      </div>
+      <div class="conteudo aviso-conteudo">
+        <h2>Um tema delicado.</h2>
+        <p class="descricao">Este conteúdo aborda assuntos sensíveis relacionados à violência contra mulheres. Leia no seu próprio ritmo. Você pode voltar quando quiser.</p>
+        <button id="continuar-aviso">CONTINUAR</button>
+        <button id="voltar-aviso" class="botao-voltar">← Voltar</button>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
